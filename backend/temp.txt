@@ -1,0 +1,35 @@
+Step 3: Test the 5 LangGraph AI Tools
+Now for the exciting part—testing the AI agent in the Chat Panel on the right side of the screen. Simply type or copy-paste the exact messages below, one by one, and press Enter to watch the AI do its work.
+
+🛠️ Test Tool 1: Log Interaction (log_interaction_tool)
+
+Prompt to type: "I just met with Dr. Emily Nakamura. We discussed the efficacy of Product X. She was very enthusiastic and I left a clinical brochure with her."
+What should happen: The agent will recognize you are logging an interaction, extract the details, log it to the database, and auto-fill the form on the left with her name, the topic, the positive sentiment, and the materials shared.
+🛠️ Test Tool 2: Edit Interaction (edit_interaction_tool)
+
+Prompt to type: "Actually, update that last interaction. Change the sentiment to negative because she raised concerns about the pricing."
+What should happen: The agent will realize you want to update the current/active interaction context. It will dynamically update the sentiment to negative and add the pricing concern to the topics without wiping out the rest of the record. Check the History tab to verify the update.
+🛠️ Test Tool 3: Analyze Sentiment (analyze_sentiment_tool)
+
+Prompt to type: "Analyze the sentiment and prescribing intent for my meeting with Dr. Nakamura."
+What should happen: The agent steps back and uses Groq (the llama-3.3-70b model) to deeply analyze the dialogue. It will reply with a data card summarizing emotional indicators and whether her intent to prescribe is Low, Medium, or High based on the pricing concern.
+🛠️ Test Tool 4: Suggest Follow-up (suggest_follow_up_tool)
+
+Prompt to type: "Generate a follow-up plan for Dr. Nakamura."
+What should happen: The agent will look at everything discussed so far and act like a sales coach. It will generate a recommendation, like suggesting you email her next week with pricing support documents.
+🛠️ Test Tool 5: Summarize Interaction (summarize_interaction_tool)
+
+Prompt to type: "Can you give me a detailed summary of my notes for Dr. Nakamura for my manager?"
+What should happen: The agent will convert the back-and-forth chat history into a clean, professional, 2-3 sentence summary suitable for a CRM report.
+If all of these interactions flow successfully, your system is fully functional and perfectly fulfills the assignment requirements!
+
+
+I just met with Dr. Emily Nakamura. We discussed the efficacy of Product X. She was very enthusiastic and I left a clinical brochure with her.
+
+Actually, update that last interaction. Change the sentiment to negative because she raised concerns about the pricing.
+
+Analyze the sentiment and prescribing intent for my meeting with Dr. Nakamura.
+
+Generate a follow-up plan for Dr. Nakamura.
+
+Can you give me a detailed summary of my notes for Dr. Nakamura for my manager?

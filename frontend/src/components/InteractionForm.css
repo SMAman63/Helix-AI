@@ -1,0 +1,66 @@
+.interaction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-section-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--neutral-400);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--neutral-100);
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.material-quick-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sentiment-selector {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.sentiment-btn {
+  padding: 5px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--neutral-200);
+  background: white;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--neutral-600);
+  transition: all 0.15s;
+}
+
+.sentiment-btn:hover { border-color: var(--neutral-300); background: var(--neutral-50); }
+.sentiment-btn.active-positive { background: var(--secondary-light); border-color: var(--secondary); color: #065F46; }
+.sentiment-btn.active-neutral { background: var(--neutral-100); border-color: var(--neutral-400); color: var(--neutral-700); }
+.sentiment-btn.active-negative { background: var(--danger-light); border-color: var(--danger); color: #991B1B; }
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--neutral-100);
+  margin-top: 4px;
+}
